@@ -21,7 +21,7 @@ FaceNet generates 512-d embeddings stored in MySQL; a Flask API serves inference
 the door endpoint; a GPIO relay on Raspberry Pi handles the physical unlock signal.
 Originally my Final Year Project at UMS. [Live demo →](https://aria.farisantoni.com)
 
-**[BasBuddy](https://github.com/farisdanish/basbuddy)** *(WIP)* — Mobile-friendly
+**[BasBuddy](https://github.com/farisdanish/basbuddy)** — Mobile-friendly
 real-time bus tracker for Malaysian public transit, built on the data.gov.my GTFS/GTFS-RT
 feeds. React frontend + a single backend poller writing to Valkey, fronting a horizontally
 scalable stateless API layer. [Live app →](https://basbuddy.farisantoni.com/)
